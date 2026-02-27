@@ -1,0 +1,104 @@
+/* Page Title */
+.attendance-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+/* Controls Container */
+.attendance-controls {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* Dropdown Styling */
+.attendance-select {
+  padding: 10px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  min-width: 200px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Smaller Session Dropdown */
+.session-select {
+  min-width: 90px;
+}
+
+/* Hover Effect */
+.attendance-select:hover {
+  border-color: #2563eb;
+}
+
+/* Focus Effect */
+.attendance-select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .attendance-controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .attendance-select {
+    width: 100%;
+  }
+}
+/* Page wrapper */
+.attendance-page {
+  padding: 30px;
+}
+
+/* Title */
+.attendance-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* Controls layout */
+.attendance-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* Dropdown styling */
+.attendance-select {
+  padding: 10px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  min-width: 220px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Session smaller */
+.session-select {
+  min-width: 90px;
+}
+
+/* Hover */
+.attendance-select:hover {
+  border-color: #2563eb;
+}
+
+/* Focus */
+.attendance-select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}

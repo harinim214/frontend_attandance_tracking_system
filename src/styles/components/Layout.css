@@ -1,0 +1,14 @@
+.layout {
+  display: flex;
+}
+
+.main-section {
+  flex: 1;
+  margin-left: 230px;
+}
+
+.page-content {
+  padding: 90px 30px 30px 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}

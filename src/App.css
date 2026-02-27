@@ -1,0 +1,16 @@
+h1, h2, h3 {
+  color: #1e293b;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #3b82f6;
+  color: white;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
